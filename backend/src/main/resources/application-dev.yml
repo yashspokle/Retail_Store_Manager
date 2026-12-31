@@ -1,0 +1,9 @@
+app:
+  jwt:
+    secret: ${JWT_SECRET:ZGV2LW9ubHktMjU2LWJpdC1zZWNyZXQta2V5LWNoYW5nZS1pbi1wcm9kdWN0aW9uLTIwMjY=}
+  payment:
+    upi-webhook-secret: ${UPI_WEBHOOK_SECRET:dev-only-upi-webhook-secret}
+  bootstrap:
+    owner-username: ${BOOTSTRAP_OWNER_USERNAME:owner}
+    owner-password: ${BOOTSTRAP_OWNER_PASSWORD:Owner@123}
+    owner-fullname: ${BOOTSTRAP_OWNER_FULLNAME:Shop Owner}

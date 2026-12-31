@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #FDF8F1;
+    color: #2A181D;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle traditional Indian paisley & textile background texture */
+.ethnic-paisley-bg {
+  background-color: #FDF8F1;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D6A642' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M40 12c9 0 16 7 16 16 0 11-11 18-16 28-5-10-16-17-16-28 0-9 7-16 16-16z'/%3E%3Ccircle cx='40' cy='26' r='4'/%3E%3Cpath d='M12 64c4-5 10-5 14 0M54 64c4-5 10-5 14 0'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.zari-border-top {
+  border-top: 3px solid #D6A642;
+}
+
+.zari-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #D6A642 20%, #781F3B 50%, #D6A642 80%, transparent);
+}
+
+/* Print Styles for 80mm Thermal & A4 Invoices */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-invoice,
+  #printable-invoice * {
+    visibility: visible;
+  }
+  #printable-invoice {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+  }
+  #printable-invoice.thermal-80mm {
+    width: 80mm !important;
+    max-width: 80mm !important;
+    font-size: 11px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
